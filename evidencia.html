@@ -123,10 +123,15 @@
 <h3>El momento del mínimo nocturno, fuera</h3>
 <p>Es propietario de otra marca y no tiene validación independiente en literatura revisada por pares. Lo mismo la pendiente del pulso en la primera mitad de la noche.</p>
 
-<h3>La recuperación del pulso al minuto, medida y descartada</h3>
-<p>El reloj no escribe esta cifra, pero graba cientos de pulsaciones por entrenamiento, así que la app podría calcularla. Antes de construirla se midió sobre treinta días de entrenamientos reales, y la medición dijo que no.</p>
-<p>El esfuerzo no era el problema: dieciocho de veintinueve sesiones superaban el 65 % del máximo estimado, que es la condición que la literatura exige para que el número signifique algo. El problema es que los picos salían repetidamente al 98 y 99 % del máximo teórico — un sensor óptico de muñeca engancha la cadencia del paso y la reporta como pulso —, y si el punto de partida no es de fiar, la resta tampoco. Los valores resultantes iban de −32 a 76 latidos en tres semanas, un rango que no es fisiología sino la diferencia entre pararse del todo o seguir andando, que los estudios cifran en diez a veinte latidos.</p>
-<p>Se decidió antes de construir, que es para lo que se midió.</p>
+<h3>La recuperación del pulso, y una lección sobre medir mal</h3>
+<p>El reloj no guarda esta cifra, pero graba cientos de pulsaciones por entrenamiento, así que puede calcularse. Se midió sobre treinta días de entrenamientos reales antes de construir nada — y la primera medición estaba mal hecha.</p>
+<p>Se calculó restando el pulso del minuto uno al <strong>pico</strong> del entrenamiento, siguiendo el protocolo clásico. Sobre este dueño salieron valores entre −32 y 76 latidos en tres semanas, que no es fisiología. La causa: sus picos aparecían repetidamente al 98 y 99 % del máximo teórico, porque un sensor óptico de muñeca engancha la cadencia del paso y la reporta como pulso. El punto de partida era falso, así que la resta también.</p>
+<p>El protocolo clásico mide desde el pico porque se hizo sobre cinta rodante, con electrocardiograma, donde el pico es lo último que ocurre y está bien medido. Nada de eso es cierto en una muñeca. La app de Fitness de Apple ancla en otro sitio: el pulso <strong>al terminar</strong> la sesión, y de nuevo al minuto y a los dos minutos. Así el pico ruidoso no entra en el cálculo.</p>
+<p>La medición se está repitiendo con ese anclaje. Hasta que sus propios números digan si la cifra es estable, esto no se implementa — y si se implementa, será comparada con su propio historial, no contra el corte de la literatura, que está definido sobre una medición que este instrumento no hace.</p>
+
+<h3>Lo que este apartado enseñó sobre los ceros</h3>
+<p>Al revisar lo anterior apareció algo que afecta a cómo hay que leer cualquier "esta señal no existe". HealthKit devuelve <strong>cero muestras y ningún error</strong> cuando una app no tiene permiso de lectura para un tipo. Un registro vacío y un permiso que nunca se pidió son indistinguibles desde dentro del programa.</p>
+<p>Varias señales que se habían dado por inexistentes en este reloj se estaban consultando sin haber sido pedidas nunca en la hoja de permisos. Ya están pedidas, y las conclusiones que dependían de esos ceros se están rehaciendo. Se cuenta aquí porque una página sobre de dónde salen las cifras debería decir también cuándo una cifra salió de un sitio equivocado.</p>
 
 <h3>El índice de regularidad del sueño, no como se esperaba</h3>
 <p>La fórmula publicada compara el estado sueño-vigilia minuto a minuto contra el mismo minuto veinticuatro horas después, y hacen falta entre seis y diez semanas para que sea fiable — a siete días la fiabilidad ronda 0,5 y el umbral aceptable es 0,8. Además, dos implementaciones del mismo índice producen distribuciones marcadamente distintas. La distancia al punto medio que usa Narelia se queda, etiquetada como métrica propia y no como ese índice.</p>
