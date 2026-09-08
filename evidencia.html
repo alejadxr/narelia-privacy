@@ -28,6 +28,8 @@
     <a href="index.html">Política de privacidad</a>
     <a href="#como">Cómo funciona</a>
     <a href="#fuentes">Fuentes</a>
+    <a href="#metodo">El método</a>
+    <a href="#descartado">Lo descartado</a>
     <a href="#limites">Límites</a>
   </nav>
 </header>
@@ -54,10 +56,23 @@
 <p><strong>Duración del sueño.</strong> National Sleep Foundation, Hirshkowitz et al., 2015. De aquí sale el intervalo recomendado por edad que la app usa para encuadrar tu propia media.</p>
 <p><strong>Condición cardiorrespiratoria.</strong> Kaminsky et al., 2022, registro FRIEND.</p>
 <p><strong>Bandas de estrés.</strong> Documentación de producto de Garmin para los límites de banda; el resto sale de tus propias lecturas.</p>
-<p><strong>Carga autonómica.</strong> Cálculo propio de Narelia. La pantalla de recuperación desglosa cuánto aportó cada señal, precisamente porque no hay una fuente externa que citar.</p>
+<p><strong>Carga autonómica.</strong> Cálculo propio de Narelia. La pantalla de recuperación desglosa cuánto aportó cada señal, precisamente porque no hay una fuente externa que citar. El reparto entre señales es una convención declarada, no un resultado: nadie publica los suyos. Whoop pondera la variabilidad dando más peso al sueño profundo y no publica el coeficiente; Oura es propietario; los modelos académicos usan aprendizaje automático y tampoco los publican.</p>
+
+<h3>Descenso nocturno del pulso</h3>
+<p>Cuánto cae tu corazón mientras duermes, comparado con tus horas de vigilia. Un descenso amortiguado predice mortalidad por todas las causas de forma independiente, ajustando por edad, sexo, diabetes y betabloqueantes, en varias cohortes.</p>
+<p>Narelia <strong>no usa los cortes de esa literatura</strong>. Los estudios sitúan el descenso normal por debajo de un cociente de 0,9, pero eso es una referencia de población y esta app no puntúa contra poblaciones: tu descenso se compara con tu propia media de las noches anteriores, con un mínimo de siete noches para decir algo y catorce para considerarlo firme.</p>
+<p>Dos decisiones de medición que conviene conocer, porque cambian el número. La cifra dormida es la <strong>media móvil de media hora más baja de la noche</strong>, no el promedio de toda la noche: la validación de Apple de octubre de 2025 sitúa la especificidad sueño-vigilia en el 78,9 %, así que entre un quinto y un cuarto de las épocas de vigilia real caen dentro de lo que el reloj llama sueño, y cada una empuja un promedio hacia arriba. Una ventana contaminada sencillamente no es la más baja. Y la cifra de vigilia sale de un <strong>bloque fijo de 10:00 a 20:00</strong> del día anterior, no de "todo lo que no es sueño", porque la hora antes de acostarse y la de después de despertar son las dos menos parecidas al resto del día y están pegadas justo a la ventana con la que se contrastarían.</p>
+<p>Los confusores que la app registra y que mueven esta cifra: el alcohol sube el pulso nocturno unos tres latidos de media, y el ejercicio que termina a menos de cuatro horas de dormir lo eleva y baja la variabilidad.</p>
+
+<h3>Variación de una noche a otra</h3>
+<p>Además de lo alta que esté tu variabilidad cardíaca, Narelia muestra cuánto se diferencian tus noches entre sí: el coeficiente de variación sobre siete noches, con un mínimo de cinco, que es donde la fiabilidad entre noches alcanza un ICC de 0,80.</p>
+<p><strong>Esta cifra no puntúa.</strong> Está en pantalla marcada como descriptiva, y la marca no es decorativa: se muestra en una columna donde el resto de figuras sí alimentan la puntuación de recuperación, y un número en esa compañía se lee como uno de ellos si no dice lo contrario. El trabajo que la respalda establece un coeficiente sobre cinco a siete noches, no una contribución a ningún compuesto — inventarle un peso sería exactamente lo que esta app no hace. Salvedad honesta: el estudio no aclara si calcula sobre SDNN o RMSSD, y este reloj escribe SDNN.</p>
 
 <h3>Cafeína</h3>
-<p>Gardiner et al., 2024 (metaanálisis): 400 mg de cafeína cuatro horas antes de dormir costaron unos 54 minutos de sueño. Ensayos agrupados sitúan la pérdida en torno a 45 minutos, y con cafeína tomada incluso seis horas antes de dormir, alrededor de 71 minutos menos de sueño total y unos 22 menos de sueño profundo.</p>
+<p>Son dos trabajos distintos y la app los cita por separado, porque dicen cosas distintas.</p>
+<p><strong>Gardiner et al., 2023</strong>, <em>Sleep Medicine Reviews</em> 69:101764. Metaanálisis de 24 ensayos: la pérdida agrupada ronda los <strong>45 minutos</strong> de sueño. De aquí salen también los dos cortes horarios que la app usa como referencia.</p>
+<p><strong>Gardiner et al., 2025</strong>, <em>SLEEP</em> 48(4):zsae230. Un ensayo, no un metaanálisis: 23 hombres recibieron dosis únicas de 100 o 400 mg. Los 400 mg cuatro horas antes de dormir costaron unos <strong>51 minutos</strong>; los 100 mg a esa misma hora no midieron nada. Veintitrés hombres no predicen tu noche, y la app lo dice así donde cita este ensayo.</p>
+<p><strong>Drake et al., 2013.</strong> De aquí sale la cifra de los 71 minutos perdidos con cafeína tomada seis horas antes de dormir.</p>
 <p>La hora límite que calcula la app no sale de una regla del tipo "nada de café después de las dos". Es tu propia hora de dormir menos el tiempo que tu propia vida media necesita para dejar tu dosis habitual por debajo del residuo que implican los cortes publicados.</p>
 <p>La app no dibuja una tarjeta de cafeína y frecuencia cardíaca, a propósito: los ensayos agrupados no encuentran efecto significativo, y dibujarla inventaría una relación.</p>
 
@@ -68,6 +83,56 @@
 
 <h3>Respiración</h3>
 <p>Balban et al., 2023, n=114: cinco minutos diarios de suspiro cíclico mejoraron el ánimo y bajaron la frecuencia respiratoria más que la meditación. <strong>No movieron la variabilidad cardíaca.</strong> La app lo dice tal cual, incluido el "no", porque la alternativa sería vender un efecto que el ensayo no encontró.</p>
+
+<h2 id="metodo">Cómo decide la app que algo merece decirse</h2>
+
+<p>Narelia compara pares de cosas de tu registro — la cafeína contra tu sueño, el THC contra tu variabilidad, el entrenamiento contra tu recuperación. Mirar muchas cosas a la vez encuentra cosas: con suficientes comparaciones, algo sale por azar. Estas son las decisiones que la app toma para que lo que te enseñe signifique algo, todas propias y todas declaradas.</p>
+
+<h3>Tus días no son independientes, y eso cuesta</h3>
+<p>Casi la mitad de las series de una sola persona tienen una correlación de más de 0,50 entre un día y el siguiente, y tratar días parecidos como si cada uno trajera información nueva infla los falsos positivos. Narelia mide ese parecido en tus propios datos y <strong>sube el número de días que exige en proporción</strong>. El suelo son doce días a cada lado de tu propia mediana; con una correlación de 0,25 esos doce ya equivalen a los veinte que pide la literatura de casos únicos, y sigue subiendo desde ahí — a 0,5 pide treinta y seis por lado.</p>
+<p>Por eso la pantalla a veces cuenta durante meses, y por eso <strong>dice el porqué</strong>: no se limita a callarse, explica que pide más días porque tus días se parecen al anterior, y enseña la correlación.</p>
+<p>Ese parecido se mide después de restarle a cada grupo su propia mediana, no sobre la serie en bruto. La razón es concreta: una serie que contiene un efecto real hereda su estructura, así que medir en bruto haría que <strong>una señal verdadera inflara su propio requisito y se suprimiera a sí misma</strong>.</p>
+
+<h3>La cifra de azar sale de tus propios días</h3>
+<p>Para saber cuántos hallazgos produciría el puro azar, la app no usa una fórmula de libro: toma tus dos series y las <strong>rota una contra otra</strong>. Eso rompe cualquier vínculo entre ellas dejando intactas ambas distribuciones y sus rachas de una semana a otra, que es justo lo que un barajado destruye. Sobre datos simulados con la estructura de una vida real, un barajado habría dicho que el azar produce un 7 % cuando produce un 17 %.</p>
+
+<h3>Los números que la app se aplica a sí misma</h3>
+<p>Medidos sobre seiscientos barridos simulados sin ningún vínculo real dentro:</p>
+<ul>
+<li><strong>4,3 %</strong> de los barridos reportan algo por azar.</li>
+<li><strong>17 % de potencia</strong>: puesta una diferencia real y clara delante, la app la encuentra unas dos veces de cada diez.</li>
+</ul>
+<p>Ese segundo número es bajo y está aquí por eso. <strong>Este análisis se pierde la mayoría de lo que hay de verdad</strong>, y es deliberado: el precio de no inventarse hallazgos es callarse muchas veces que había algo. La consecuencia que importa: <strong>una pantalla callada no es prueba de que no haya nada</strong>.</p>
+
+<h3>La ventana son 180 días, y tiene un precio</h3>
+<p>El barrido lee medio año. No es una preferencia: con la corrección anterior, un par cuyos días se parecen mucho puede necesitar más de cien días a cada lado, y una ventana más corta habría contado hacia un número que nunca podía alcanzar. Una cuenta atrás que no puede terminar es peor que mirar más atrás. El precio, dicho también en la app: un patrón de hace medio año pesa lo mismo que uno del mes pasado, y las cosas que esto mide cambian con la estación y con la vida.</p>
+
+<h3>La vida media de la cafeína es una heurística propia</h3>
+<p>No existe método publicado que estime la vida media personal de la cafeína solo con las dosis registradas y su efecto: todos los validados necesitan al menos una concentración medida en sangre o saliva. Lo que Narelia ajusta es <strong>cómo caen tus propias respuestas</strong> en las horas siguientes a una dosis, y lo dice así en pantalla. Además, la cafeína no se elimina a un ritmo único — se frena según sube la dosis, de unas 0,163 por hora a 50 mg a 0,098 a 750 mg — así que la curva única que dibuja la app es una aproximación que empeora cuanto mayor es la dosis.</p>
+
+<h2 id="descartado">Lo que se investigó y se dejó fuera</h2>
+
+<p>Esta sección existe porque una lista de lo que una app hace, sin lo que decidió no hacer, cuenta la mitad de la historia.</p>
+
+<h3>La variabilidad cardíaca de día, fuera de la puntuación</h3>
+<p>El reloj escribe lecturas de día y de noche, y miden cosas distintas — por eso mismo no se mezclan. Toda la literatura de entrenamiento guiado por variabilidad valida la de reposo, precisamente porque está libre de los factores que dominan la diurna: postura, movimiento y actividad reciente. Sentado, el cuerpo se comporta más como de pie que como tumbado. El reloj no dice en qué postura estabas ni qué habías hecho antes, y no hay forma de separarlo después. No existe ninguna puntuación publicada que combine ambas.</p>
+
+<h3>El oxígeno en sangre, fuera de toda puntuación</h3>
+<p>La sensibilidad del sensor para detectar una bajada clínicamente significativa es del 35 % en este modelo de reloj, y en estudios sobre pacientes respiratorios la mitad de los sujetos cambia de categoría de una noche a otra. Sirve como tendencia lenta sobre muchas noches; nunca para puntuar una.</p>
+
+<h3>El momento del mínimo nocturno, fuera</h3>
+<p>Es propietario de otra marca y no tiene validación independiente en literatura revisada por pares. Lo mismo la pendiente del pulso en la primera mitad de la noche.</p>
+
+<h3>La recuperación del pulso al minuto, medida y descartada</h3>
+<p>El reloj no escribe esta cifra, pero graba cientos de pulsaciones por entrenamiento, así que la app podría calcularla. Antes de construirla se midió sobre treinta días de entrenamientos reales, y la medición dijo que no.</p>
+<p>El esfuerzo no era el problema: dieciocho de veintinueve sesiones superaban el 65 % del máximo estimado, que es la condición que la literatura exige para que el número signifique algo. El problema es que los picos salían repetidamente al 98 y 99 % del máximo teórico — un sensor óptico de muñeca engancha la cadencia del paso y la reporta como pulso —, y si el punto de partida no es de fiar, la resta tampoco. Los valores resultantes iban de −32 a 76 latidos en tres semanas, un rango que no es fisiología sino la diferencia entre pararse del todo o seguir andando, que los estudios cifran en diez a veinte latidos.</p>
+<p>Se decidió antes de construir, que es para lo que se midió.</p>
+
+<h3>El índice de regularidad del sueño, no como se esperaba</h3>
+<p>La fórmula publicada compara el estado sueño-vigilia minuto a minuto contra el mismo minuto veinticuatro horas después, y hacen falta entre seis y diez semanas para que sea fiable — a siete días la fiabilidad ronda 0,5 y el umbral aceptable es 0,8. Además, dos implementaciones del mismo índice producen distribuciones marcadamente distintas. La distancia al punto medio que usa Narelia se queda, etiquetada como métrica propia y no como ese índice.</p>
+
+<h3>Las fases del sueño, fuera de la puntuación</h3>
+<p>El reloj subestima el sueño profundo de forma sistemática y su concordancia con la polisomnografía es peor que la de otros dispositivos. Las fases siguen siendo datos que puedes ver; no puntúan.</p>
 
 <h2 id="limites">Lo que estas cifras no pueden hacer</h2>
 
