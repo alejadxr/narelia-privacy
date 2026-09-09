@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Narelia · Tus datos, no los de nadie</title>
+<meta name="description" content="Narelia lee tu Apple Watch y te enseña la aritmética sobre tus propios datos. No inventa rangos normales, no diagnostica, y cuando le faltan días te dice cuántos. Beta abierta.">
+<meta property="og:title" content="Narelia · Tus datos, no los de nadie">
+<meta property="og:description" content="La mayoría de las apps de salud te comparan con una tabla de población. Ésta te compara contigo. Beta abierta para iPhone y Apple Watch.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+<style>
+  .hero { padding: 8px 0 0; }
+  .hero h1 { font-size: 42px; margin-bottom: 18px; }
+  .hero p.big { font-size: 20px; color: var(--muted); margin: 0 0 30px; max-width: 34em; }
+  .cta {
+    display: inline-block; background: var(--accent); color: #fff;
+    text-decoration: none; font-weight: 600; font-size: 17px;
+    padding: 14px 26px; border-radius: 12px; border: 0;
+  }
+  .cta:hover { filter: brightness(1.08); }
+  .cta-note { color: var(--faint); font-size: 14px; margin: 12px 0 0; }
+  .pairs { margin: 44px 0 0; border-top: 1px solid var(--rule); }
+  .pair { padding: 22px 0; border-bottom: 1px solid var(--rule); }
+  .pair h3 { margin: 0 0 6px; font-size: 17px; font-weight: 600; letter-spacing: -.01em; }
+  .pair p { margin: 0; color: var(--muted); font-size: 16px; }
+  .quiet { color: var(--faint); font-size: 15px; }
+  .screens { margin: 40px 0 0; }
+  .screens li { margin-bottom: 10px; color: var(--muted); }
+  .foot-links { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--rule); font-size: 15px; }
+  .foot-links a { color: var(--accent); }
+  .warn { font-size: 15px; color: var(--muted); border-left: 3px solid var(--rule); padding-left: 16px; margin: 34px 0 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <span class="mark">Narelia</span>
+  <h1>Tus datos, no los de nadie.</h1>
+  <p class="big">
+    Casi todas las apps de salud te comparan con una tabla de población.
+    Ésta te compara contigo: cuando un número marca 50, ése es el punto medio
+    de tus propias lecturas, no una nota sobre cien.
+  </p>
+  <a class="cta" href="https://testflight.apple.com/join/KAwauxRQ">Probarla en TestFlight</a>
+  <p class="cta-note">iPhone con iOS 26 o posterior. Apple Watch recomendado. Gratis, sin cuenta.</p>
+</header>
+
+<div class="pairs">
+
+  <div class="pair">
+    <h3>Tarda días en decir algo, y te dice cuántos faltan</h3>
+    <p>
+      Una línea base necesita historial. Mientras se forma, la pantalla cuenta
+      los días que lleva de los que necesita — en vez de enseñar una cifra que
+      todavía no significa nada.
+    </p>
+  </div>
+
+  <div class="pair">
+    <h3>Informa, no diagnostica</h3>
+    <p>
+      Escribe «47 minutos menos que tu mediana». No escribe «tu recuperación es
+      mala». La aritmética la hace el programa; la interpretación es tuya.
+    </p>
+  </div>
+
+  <div class="pair">
+    <h3>Compara tus días contigo mismo</h3>
+    <p>
+      Registra agua, cafeína, THC o creatina y pone tus días con y sin ellos uno
+      al lado del otro. Cuando encuentra una diferencia, te enseña los dos grupos
+      de días — y cuánto de esa diferencia puede ser casualidad.
+    </p>
+  </div>
+
+  <div class="pair">
+    <h3>Dice cuándo no sabe</h3>
+    <p>
+      Este análisis se pierde la mayoría de lo que hay de verdad: encuentra unas
+      dos de cada diez diferencias reales. Está escrito en la app y en la página
+      de fuentes, porque una pantalla callada no es prueba de que no haya nada.
+    </p>
+  </div>
+
+  <div class="pair">
+    <h3>No sale nada de tu teléfono</h3>
+    <p>
+      Sin cuenta, sin servidor, sin analítica, sin identificadores publicitarios.
+      Todo vive en tu iPhone y en tu app Salud. El autor no tiene copia de nada.
+    </p>
+  </div>
+
+</div>
+
+<div class="screens">
+  <p class="quiet">Lo que verás dentro:</p>
+  <ul>
+    <li>Tu puntuación de recuperación, con las cinco señales que la componen y cuánto aportó cada una.</li>
+    <li>El hipnograma de la noche sobre el reloj real, y cuánto cayó tu corazón mientras dormías.</li>
+    <li>Cuánto se recupera tu pulso cuando paras de entrenar, comparado con tus propias sesiones.</li>
+    <li>Qué mueve cada señal, según tus propios días.</li>
+  </ul>
+</div>
+
+<p class="warn">
+  Narelia no es un dispositivo médico y su autor no es profesional sanitario.
+  Nada de lo que muestra es un diagnóstico ni un consejo clínico. Las cifras
+  vienen de un reloj de consumo y sirven para compararte contigo a lo largo del
+  tiempo, no para decidir nada clínico.
+</p>
+
+<div class="foot-links">
+  <a href="evidencia.html">Responsabilidad y fuentes</a> ·
+  <a href="index.html">Política de privacidad</a> ·
+  <a href="mailto:alejandxr@icloud.com">alejandxr@icloud.com</a>
+</div>
+
+</div>
+</body>
+</html>
